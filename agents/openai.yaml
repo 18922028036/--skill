@@ -1,0 +1,4 @@
+interface:
+  display_name: "体育教案手写回填"
+  short_description: "Batch-fill PE lesson reflections into handwritten Word outputs"
+  default_prompt: "Use $pe-lesson-handwrite-docx to batch-fill PE lesson plan reflections, generate handwriting images, and insert them back into Word files."
